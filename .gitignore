@@ -1,0 +1,98 @@
+
+
+.myenv/
+myenv/
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+bin/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyPI configuration
+.pypirc
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nosexml/
+coverage.xml
+*.cover
+*.py,cover
+.competency/
+.cache
+.pytest_cache/
+.ruff_cache/
+
+# Translations
+*.mo
+*.pot
+
+# Django stuff:
+*.log
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+
+# Flask stuff:
+instance/
+.webassets-cache
+
+# Scrapy stuff:
+.scrapy
+
+# Sphinx documentation
+docs/_build/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# IPython
+RoughDrafts/
+
+# Virtual Environments (Crucial to ignore)
+.venv/
+venv/
+ENV/
+env/
+ENV/local/
+ENV/lib/
+pyenv/
+.python-version
+
+# Environment variables and secrets (Never commit these!)
+.env
+.env.template
+.env.development
+.env.local
+.env.production
+.secrets
+
+# IDEs / Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
