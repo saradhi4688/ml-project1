@@ -1,0 +1,27 @@
+<% layout('/layouts/basic') %> 
+
+  <body>
+    <h3>
+      all listings
+    </h3>
+
+    <div class="row row-cols-lg-3 ">
+      <% for(let listing of alllistings){ %>
+        <a href="/listing/<%= listing._id %>" class="listing-link">
+          <div class="card" style="width: 25rem;">
+            <img src="<%= listing.image.url %>" class="card-img-top" alt="<%= listing.title %>" style="height: 18rem;">
+            <div class="card-body">
+              <p class="card-text">
+                <%= listing.title%> <br>
+                  <%= listing.price %>
+              </p>
+            </div>
+          </div>
+        </a>
+        <% } %>
+
+    </div>
+
+
+
+  </body>

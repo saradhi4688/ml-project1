@@ -1,0 +1,371 @@
+[
+    {
+        "Employee_ID": "E1001",
+        "Age": 26,
+        "Department": "IT",
+        "Experience_Years": 3.0,
+        "Monthly_Salary": 47490.0,
+        "Performance_Score": 83.0,
+        "Working_Hours": 7.0
+    },
+    {
+        "Employee_ID": "E1002",
+        "Age": 48,
+        "Department": "Finance",
+        "Experience_Years": 7.0,
+        "Monthly_Salary": 84990.0,
+        "Performance_Score": 58.0,
+        "Working_Hours": 7.0
+    },
+    {
+        "Employee_ID": "E1003",
+        "Age": 37,
+        "Department": "Sales",
+        "Experience_Years": 0.0,
+        "Monthly_Salary": 71984.0,
+        "Performance_Score": 94.0,
+        "Working_Hours": 9.0
+    },
+    {
+        "Employee_ID": "E1004",
+        "Age": 45,
+        "Department": "IT",
+        "Experience_Years": 0.0,
+        "Monthly_Salary": 37213.0,
+        "Performance_Score": 92.0,
+        "Working_Hours": 7.0
+    },
+    {
+        "Employee_ID": "E1005",
+        "Age": 30,
+        "Department": "IT",
+        "Experience_Years": 12.0,
+        "Monthly_Salary": null,
+        "Performance_Score": 81.0,
+        "Working_Hours": 8.0
+    },
+    {
+        "Employee_ID": "E1006",
+        "Age": 50,
+        "Department": "Sales",
+        "Experience_Years": 9.0,
+        "Monthly_Salary": 63335.0,
+        "Performance_Score": 72.0,
+        "Working_Hours": 9.0
+    },
+    {
+        "Employee_ID": "E1007",
+        "Age": 26,
+        "Department": "IT",
+        "Experience_Years": -3.0,
+        "Monthly_Salary": 82677.0,
+        "Performance_Score": 87.0,
+        "Working_Hours": 9.0
+    },
+    {
+        "Employee_ID": "E1008",
+        "Age": 47,
+        "Department": "Marketing",
+        "Experience_Years": 4.0,
+        "Monthly_Salary": 78711.0,
+        "Performance_Score": 58.0,
+        "Working_Hours": 7.0
+    },
+    {
+        "Employee_ID": "E1009",
+        "Age": 53,
+        "Department": "it",
+        "Experience_Years": 8.0,
+        "Monthly_Salary": 48007.0,
+        "Performance_Score": 62.0,
+        "Working_Hours": 10.0
+    },
+    {
+        "Employee_ID": "E1010",
+        "Age": 27,
+        "Department": "Sales",
+        "Experience_Years": 6.0,
+        "Monthly_Salary": 81442.0,
+        "Performance_Score": 73.0,
+        "Working_Hours": 9.0
+    },
+    {
+        "Employee_ID": "E1011",
+        "Age": 23,
+        "Department": "Sales",
+        "Experience_Years": 7.0,
+        "Monthly_Salary": 82557.0,
+        "Performance_Score": 76.0,
+        "Working_Hours": 7.0
+    },
+    {
+        "Employee_ID": "E1012",
+        "Age": 25,
+        "Department": "IT",
+        "Experience_Years": null,
+        "Monthly_Salary": 38736.0,
+        "Performance_Score": 65.0,
+        "Working_Hours": 6.0
+    },
+    {
+        "Employee_ID": "E1013",
+        "Age": 46,
+        "Department": "Marketing",
+        "Experience_Years": 0.0,
+        "Monthly_Salary": 93020.0,
+        "Performance_Score": 89.0,
+        "Working_Hours": 10.0
+    },
+    {
+        "Employee_ID": "E1014",
+        "Age": 25,
+        "Department": "Marketing",
+        "Experience_Years": 7.0,
+        "Monthly_Salary": 28494.0,
+        "Performance_Score": 63.0,
+        "Working_Hours": 6.0
+    },
+    {
+        "Employee_ID": "E1015",
+        "Age": 42,
+        "Department": "HR",
+        "Experience_Years": 2.0,
+        "Monthly_Salary": -25000.0,
+        "Performance_Score": 80.0,
+        "Working_Hours": 9.0
+    },
+    {
+        "Employee_ID": "E1016",
+        "Age": 25,
+        "Department": "Sales",
+        "Experience_Years": 6.0,
+        "Monthly_Salary": 38678.0,
+        "Performance_Score": 86.0,
+        "Working_Hours": 6.0
+    },
+    {
+        "Employee_ID": "E1017",
+        "Age": 23,
+        "Department": "Finance",
+        "Experience_Years": 0.0,
+        "Monthly_Salary": 65579.0,
+        "Performance_Score": 68.0,
+        "Working_Hours": 8.0
+    },
+    {
+        "Employee_ID": "E1018",
+        "Age": 44,
+        "Department": " IT ",
+        "Experience_Years": 12.0,
+        "Monthly_Salary": 80553.0,
+        "Performance_Score": 90.0,
+        "Working_Hours": 7.0
+    },
+    {
+        "Employee_ID": "E1019",
+        "Age": 53,
+        "Department": "Sales",
+        "Experience_Years": 0.0,
+        "Monthly_Salary": 90344.0,
+        "Performance_Score": 81.0,
+        "Working_Hours": 9.0
+    },
+    {
+        "Employee_ID": "E1020",
+        "Age": 31,
+        "Department": null,
+        "Experience_Years": 4.0,
+        "Monthly_Salary": 50477.0,
+        "Performance_Score": 70.0,
+        "Working_Hours": 10.0
+    },
+    {
+        "Employee_ID": "E1021",
+        "Age": 38,
+        "Department": "HR",
+        "Experience_Years": 5.0,
+        "Monthly_Salary": 73037.0,
+        "Performance_Score": 84.0,
+        "Working_Hours": 7.0
+    },
+    {
+        "Employee_ID": "E1022",
+        "Age": 43,
+        "Department": "Marketing",
+        "Experience_Years": 3.0,
+        "Monthly_Salary": 92698.0,
+        "Performance_Score": 65.0,
+        "Working_Hours": 7.0
+    },
+    {
+        "Employee_ID": "E1023",
+        "Age": 31,
+        "Department": "Sales",
+        "Experience_Years": 15.0,
+        "Monthly_Salary": 59845.0,
+        "Performance_Score": 69.0,
+        "Working_Hours": 9.0
+    },
+    {
+        "Employee_ID": "E1024",
+        "Age": 54,
+        "Department": "Sales",
+        "Experience_Years": 0.0,
+        "Monthly_Salary": 30501.0,
+        "Performance_Score": 66.0,
+        "Working_Hours": -5.0
+    },
+    {
+        "Employee_ID": "E1025",
+        "Age": 32,
+        "Department": "Sales",
+        "Experience_Years": 14.0,
+        "Monthly_Salary": 23343.0,
+        "Performance_Score": 80.0,
+        "Working_Hours": 10.0
+    },
+    {
+        "Employee_ID": "E1026",
+        "Age": 23,
+        "Department": "IT",
+        "Experience_Years": 0.0,
+        "Monthly_Salary": 31465.0,
+        "Performance_Score": 95.0,
+        "Working_Hours": 8.0
+    },
+    {
+        "Employee_ID": "E1027",
+        "Age": 44,
+        "Department": "Finance",
+        "Experience_Years": 15.0,
+        "Monthly_Salary": 51340.0,
+        "Performance_Score": 84.0,
+        "Working_Hours": 6.0
+    },
+    {
+        "Employee_ID": "E1028",
+        "Age": 49,
+        "Department": "HR",
+        "Experience_Years": 4.0,
+        "Monthly_Salary": 47204.0,
+        "Performance_Score": 77.0,
+        "Working_Hours": 10.0
+    },
+    {
+        "Employee_ID": "E1029",
+        "Age": 40,
+        "Department": "Marketing",
+        "Experience_Years": 1.0,
+        "Monthly_Salary": 32748.0,
+        "Performance_Score": 55.0,
+        "Working_Hours": null
+    },
+    {
+        "Employee_ID": "E1030",
+        "Age": 50,
+        "Department": "Sales",
+        "Experience_Years": 2.0,
+        "Monthly_Salary": 34198.0,
+        "Performance_Score": 69.0,
+        "Working_Hours": 8.0
+    },
+    {
+        "Employee_ID": "E1031",
+        "Age": 52,
+        "Department": "IT",
+        "Experience_Years": 6.0,
+        "Monthly_Salary": 85728.0,
+        "Performance_Score": 87.0,
+        "Working_Hours": 9.0
+    },
+    {
+        "Employee_ID": "E1032",
+        "Age": 24,
+        "Department": "sales",
+        "Experience_Years": 1.0,
+        "Monthly_Salary": 37192.0,
+        "Performance_Score": 85.0,
+        "Working_Hours": 8.0
+    },
+    {
+        "Employee_ID": "E1033",
+        "Age": 27,
+        "Department": "Sales",
+        "Experience_Years": 5.0,
+        "Monthly_Salary": 63936.0,
+        "Performance_Score": 89.0,
+        "Working_Hours": 6.0
+    },
+    {
+        "Employee_ID": "E1034",
+        "Age": 31,
+        "Department": "Finance",
+        "Experience_Years": 0.0,
+        "Monthly_Salary": 60838.0,
+        "Performance_Score": 71.0,
+        "Working_Hours": 7.0
+    },
+    {
+        "Employee_ID": "E1035",
+        "Age": 44,
+        "Department": "IT",
+        "Experience_Years": 3.0,
+        "Monthly_Salary": 49430.0,
+        "Performance_Score": 76.0,
+        "Working_Hours": 10.0
+    },
+    {
+        "Employee_ID": "E1036",
+        "Age": 33,
+        "Department": "Sales",
+        "Experience_Years": 6.0,
+        "Monthly_Salary": 72298.0,
+        "Performance_Score": 88.0,
+        "Working_Hours": 9.0
+    },
+    {
+        "Employee_ID": "E1037",
+        "Age": 24,
+        "Department": "Finance",
+        "Experience_Years": 12.0,
+        "Monthly_Salary": 38836.0,
+        "Performance_Score": 62.0,
+        "Working_Hours": 6.0
+    },
+    {
+        "Employee_ID": "E1038",
+        "Age": 48,
+        "Department": "HR",
+        "Experience_Years": 1.0,
+        "Monthly_Salary": 93382.0,
+        "Performance_Score": 73.0,
+        "Working_Hours": 7.0
+    },
+    {
+        "Employee_ID": "E1039",
+        "Age": 42,
+        "Department": "HR",
+        "Experience_Years": 1.0,
+        "Monthly_Salary": 50779.0,
+        "Performance_Score": 65.0,
+        "Working_Hours": 8.0
+    },
+    {
+        "Employee_ID": "E1040",
+        "Age": 41,
+        "Department": "HR",
+        "Experience_Years": 12.0,
+        "Monthly_Salary": 87073.0,
+        "Performance_Score": 62.0,
+        "Working_Hours": 8.0
+    },
+    {
+        "Employee_ID": "E1004",
+        "Age": 45,
+        "Department": "IT",
+        "Experience_Years": 0.0,
+        "Monthly_Salary": 37213.0,
+        "Performance_Score": 92.0,
+        "Working_Hours": 7.0
+    }
+]

@@ -1,0 +1,40 @@
+<% layout('/layouts/basic') %>
+    <form method="POST" action="/listing" novalidate class="needs-validation" enctype="multipart/form-data">
+      <div class="mb-3">
+        <label for="title">Title</label>
+        <input id="title" class="form-control" name="list[title]" placeholder="Title" type="text" required>
+        <div class="valid-feedback"> superr raaa</div>
+        <div class="invalid-feedback">Please enter a title.</div>
+      </div>
+      <div class="mb-3">
+        <label for="description">Description</label>
+        <input id="description" class="form-control" name="list[description]" placeholder="Description" type="text" required>
+        <div class="valid-feedback"> looks good</div>
+        <div class="invalid-feedback">Please enter a description.</div>
+      </div>
+      <div class="mb-3">
+        <label for="image" class="form-label">upload image</label>
+        <input name="list[image]" type="file" class="form-control">
+      </div>
+
+      
+      <div class="mb-3">
+        <label for="price">Price</label>
+        <input id="price" class="form-control" name="list[price]" placeholder="Price" type="number" required>
+        <div class="invalid-feedback">Enter a valid price.</div>
+      </div>
+      <div class="mb-3">
+        <label for="location">Location</label>
+        <input id="location" class="form-control" name="list[location]" placeholder="Location" type="text" required>
+        <div class="invalid-feedback">Please enter a location.</div>
+      </div>
+      <div class="mb-3">
+        <label for="country">Country</label>
+        <input id="country" class="form-control" name="list[country]" placeholder="Country" type="text" required>
+        <div class="invalid-feedback">Please enter a country.</div>
+      </div>
+      <div class="mb-3">
+        <button class="btn btn-primary" type="submit">Add</button>
+      </div>
+    </form>
+    

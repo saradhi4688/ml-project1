@@ -1,0 +1,35 @@
+<% layout('/layouts/basic') %>
+
+<div class="row">
+  <div class="col-8 offset-2">
+
+  
+  
+    <h3>Edit your Listing</h3>
+    <form method="POST" action="/listing/<%= listing._id %>?_method=PUT" enctype="multipart/form-data">
+      <label for ='title'></label>
+      <input name="list[title]" class="form-control" value="<%= listing.title %>" type="text" />
+
+      <label for ='description'></label>
+      <textarea name="list[description]" class ="form-control"> <%= listing.description %>  </textarea>
+      
+      <div class="mb-3">
+        <label for="image" class="form-label">upload image</label>
+        <input name="list[image]" type="file" class="form-control">
+      </div>
+
+      
+      <label for ='price'></label>
+      <input name="list[price]"  class="form-control" value="<%= listing.price %>" type="number" />
+      
+      <label for ='country'></label>
+      <input name="list[country]" class="form-control" value="<%= listing.country %>" type="text" />
+      
+      <label for ='location'></label>
+      <input name="list[location]"class="form-control"  value="<%= listing.location %>" type="text" />
+      <br>
+      <button  class=" btn btn-primary" >Edit</button>
+    </form>
+  
+  </div>
+</div>

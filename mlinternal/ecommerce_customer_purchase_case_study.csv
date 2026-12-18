@@ -1,0 +1,42 @@
+Customer_ID,Age,Gender,City,Product_Category,Purchase_Amount,Number_of_Items_Purchased,Discount_%,Customer_Rating,Purchase_Date,Payment_Method
+C1001,22,Female,Vijayawada,Groceries,8838.46,1,7.7,4.6,2026-01-05,Cash
+C1002,43,Male,Vijayawada,Home & Kitchen,6869.91,1,14.2,2.8,2026-01-12,Card
+C1003,21,Male,Chennai,Electronics,12031.8,5,15.1,2.8,2026-01-19,UPI
+C1004,37,Male,Chennai,Groceries,8300.8,6,8.3,1.4,2026-01-26,Card
+C1005,41,Female,Vijayawada,Books,,5,36.7,3.7,2026-02-02,Card
+C1006,57,Female,Hyderabad,Groceries,581.6,4,33.1,4.3,2026-02-09,Card
+C1007,46,Male,Bengaluru,Home & Kitchen,10351.47,6,4.3,3.5,2026-02-16,Cash
+C1008,32,Female,Chennai,Clothing,-500.0,2,14.8,2.0,2026-02-23,Cash
+C1009,41,Female,Visakhapatnam,Groceries,3542.52,6,9.3,4.1,2026-03-02,Cash
+C1010,26,Male,Visakhapatnam,electronics,8392.98,3,18.0,1.6,2026-03-09,UPI
+C1011,43,Female,Bengaluru,Clothing,7982.09,5,11.1,4.3,2026-03-16,Cash
+C1012,60,Female,Chennai,Home & Kitchen,7467.02,1,20.1,,2026-03-23,UPI
+C1013,44,Female,Bengaluru,Clothing,4166.56,5,36.9,2.2,2026-03-30,Card
+C1014,26,Male,Bengaluru,Electronics,8051.1,3,15.3,3.1,2026-04-06,Card
+C1015,57,Female,Bengaluru,Home & Kitchen,14771.65,3,26.0,3.5,2026-04-13,UPI
+C1016,56,Male,Chennai,Clothing,9464.32,1,23.8,2.0,2026-04-20,UPI
+C1017,22,Female,Chennai,Home & Kitchen,9554.49,6,30.1,5.8,2026-04-27,UPI
+C1018,25,Male,Hyderabad,Books,13676.6,4,2.5,2.7,2026-05-04,UPI
+C1019,18,Female,Bengaluru,Home & Kitchen,14449.04,2,29.8,4.6,2026-05-11,Cash
+C1020,29,Female,Chennai,Clothing,8900.97,6,37.9,4.3,2026-05-18,
+C1021,24,Female,Hyderabad,Books,2724.0,1,24.1,1.4,2026-05-25,Cash
+C1022,37,Female,Vijayawada,Electronics,6056.42,4,11.5,3.6,2026-06-01,Card
+C1023,23,Female,Vijayawada,Clothing,14184.96,2,26.9,2.2,2026-06-08,UPI
+C1024,42,Female,Chennai,Books,5347.85,3,28.5,4.0,2026-06-15,UPI
+C1025,18,Female,Vijayawada,Home & Kitchen,10664.53,1,26.3,3.2,2026-06-22,Card
+C1026,52,Female,Chennai,Electronics,7104.44,2,110.0,2.8,2026-06-29,Cash
+C1027,27,Male,Bengaluru,Books,5985.82,4,38.9,4.6,2026-07-06,UPI
+C1028,32,Female,Bengaluru,Clothing,8067.96,4,38.2,1.2,2026-07-13,Card
+C1029,56,Female,Hyderabad,Home & Kitchen,12378.84,5,17.0,3.2,2026-07-20,UPI
+C1030,22,Female,Bengaluru,Home & Kitchen,9685.61,6,23.7,2.3,2026-07-27,Cash
+C1031,27,Male,Chennai,Home & Kitchen,12984.46,4,1.6,1.1,2026-08-03,Card
+C1032,41,Female,Visakhapatnam,Groceries,9658.41,2,39.5,4.0,2026-08-10,UPI
+C1033,53,Female,Vijayawada,Clothing,14989.67,6,32.7,3.2,2026-08-17,UPI
+C1034,21,Female,Bengaluru,Books,7911.37,5,25.5,4.6,2026-08-24,UPI
+C1035,26,Female,Bengaluru,Books,5115.96,4,30.4,3.4,2026-08-31,Cash
+C1036,37,Female,Visakhapatnam,Groceries,1751.97,5,7.5,2.3,2026-09-07,Cash
+C1037,19,Female,Visakhapatnam,Home & Kitchen,8631.47,1,12.3,4.9,2026-09-14,Cash
+C1038,18,Female,Vijayawada,Electronics,3463.56,2,9.9,1.5,2026-09-21,UPI
+C1039,34,Male,Hyderabad,Books,473.32,3,23.8,1.2,2026-09-28,UPI
+C1040,49,Female,Bengaluru,Electronics,4698.47,3,3.7,3.9,2026-10-05,Cash
+C1003,21,Male,Chennai,Electronics,12031.8,5,15.1,2.8,2026-01-19,UPI

@@ -1,0 +1,21 @@
+.navbar{
+    height: 5 rem;
+}
+.card{
+ border: none !important;
+ margin-bottom : 2rem;
+ margin-top: 2rem;
+}
+.card-img-top{
+ object-fit: cover;
+  margin-bottom : 2rem;
+ 
+
+}
+.listing-link{
+    text-decoration: none;
+}
+#map{
+    height:400px;
+    width:60vh;
+}
